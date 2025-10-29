@@ -1,0 +1,3 @@
+Train text to encoding.
+Hello world!
+see ya
